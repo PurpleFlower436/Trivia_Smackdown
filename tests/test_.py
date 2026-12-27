@@ -40,13 +40,14 @@ def test_is_valid_input_scenarios(user_input, expected_result):
 ])
 
 def test_calculate_points_scenarios(player_answer, correct_answer, expected_points):
-
+    """Check that correct answers score points and incorrect or invalid answers do not."""
     assert calculate_points(player_answer, correct_answer) == expected_points
 
 
 
 
 def test_add_points():
+    """Verify that adding points increases a player's score cumulatively."""
     
     p1 = Player("Tony")
 
@@ -64,6 +65,7 @@ def test_add_points():
 
 
 def test_determine_winner_scenarios(p1_score,p2_score,expected_result  ):
+    """Check winner selection for player wins, computer wins, and ties."""
     p1 = Player("Tony")
     p2 = Player("Computer")
 
