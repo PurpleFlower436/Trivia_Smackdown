@@ -16,18 +16,22 @@ from src.questions import QUESTION_BANK
 
 
 def newGame():
-    """
-    Runs the main gameplay loop for Trivia Smackdown.
+    
+    """Run a Trivia Smackdown session and display historical player scores.
 
-    This function controls the entire game flow from start to finish by running 
-    these simple steps:
-    1. Welcomes the player and explains the rules of Trivia Smackdown.
-    2. Takes the player's name and sets up the scoreboard tracking.
-    3. Starts a loop that lets the player keep playing new rounds until they decide to quit.
-    4. Asks the player to select a question category, difficulty, and computer bot opponent.
-    5. Loops through the trivia questions, making sure the player only inputs valid choices (a-f).
-    6. Calculates round points, updates scores, and saves them to the leaderboard database.
-    7. Declares the final match winner and prints out the updated standings table.
+    This function controls the game flow by:
+    1. Welcoming the player and explaining the rules.
+    2. Taking the player's name and creating player and computer score tracking.
+    3. Letting the player choose categories, difficulty, and a computer bot.
+    4. Showing questions and validating the player's answers.
+    5. Calculating points and accumulating scores across rounds until the player quits.
+    6. Declaring the winner after each round.
+    7. Appending the player's final session score to score_history without replacing
+       scores from previous sessions.
+    8. Displaying all entries in the historical score_history leaderboard.
+
+    :return: None
+    """
 
     :return: None
     """
