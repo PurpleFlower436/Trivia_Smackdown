@@ -33,8 +33,7 @@ def newGame():
     :return: None
     """
 
-    :return: None
-    """
+    
     ui.show_title("Welcome to Trivia Smackdown!")
     ui.show_title("You will have four categories to choose from: Marvel, World History, Pop Culture, and Disney World.")
     print("")
