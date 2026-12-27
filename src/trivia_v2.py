@@ -107,8 +107,8 @@ def newGame():
 
             p2.add_points(player_2_score)
 
-        user_decision.strip().upper() = input(str("Do you want to keep playing? Type in Y for Yes or Q to quit:"))
-
+        user_decision = input(str("Do you want to keep playing? Type in Y for Yes or Q to quit:"))
+        user_decision = user_decision.strip().upper()
 
         winner = determine_winner(p1, p2)
         print("\n", winner)
