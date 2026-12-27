@@ -4,7 +4,7 @@ import pandas as pd
 
 import random
 from sqlalchemy import select, desc
-from src.leaderboard import score_leaderboard, update_leaderboard, initialize_leaderboard, engine
+from src.leaderboard import engine, record_game_score, score_history
 from src.utils import (
     calculate_points,
     determine_winner,
@@ -45,9 +45,6 @@ def newGame():
 
     p2 = Player("Computer")
 
-    initialize_leaderboard(p1.name, p1.score)
-    initialize_leaderboard(p2.name, p2.score)
-    
     user_decision = "Y"
     while user_decision == "Y":
         while True:
@@ -104,14 +101,8 @@ def newGame():
 
             p1.add_points(player_1_score)
             print("")
-            update_leaderboard(p1.name, p1.score)
-            
+
             p2.add_points(player_2_score)
-            update_leaderboard(p2.name, p2.score)
-            
-
-
-
 
         user_decision = input(str("Do you want to keep playing? Type in Y for Yes or Q to quit:"))
 
@@ -119,15 +110,13 @@ def newGame():
         winner = determine_winner(p1, p2)
         print("\n", winner)
 
-        stmt = select(score_leaderboard)
+    record_game_score(p1.name, p1.score, score_history)
 
-        with engine.connect() as connection:
-            df = pd.read_sql_query(stmt, connection)
+    stmt = select(score_history)
+    with engine.connect() as connection:
+        score_history_df = pd.read_sql_query(stmt, connection)
 
-
-        print("\n=======Current Leaderboard==========")
-        print(df.to_string(index=False))
-
-
+    print("\n=======Historical Leaderboard==========")
+    print(score_history_df.to_string(index=False))
 
 newGame()
