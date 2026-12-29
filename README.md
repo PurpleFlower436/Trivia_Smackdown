@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/12cbf5cb-af5c-46e9-b690-2ea1d43d6502
+
 # Trivia_Smackdown
 
 This is a single player Python trivia game played in GitHub Codespaces. Each player chooses from four categories (Marvel, History, Disney World, Pop Culture) and an easy or hard difficulty, then answers five questions per round. After each round, players can choose to continue with a new category/difficulty or quit and see their final scores and the winner. 
@@ -5,9 +9,9 @@ This is a single player Python trivia game played in GitHub Codespaces. Each pla
 
 Here is a demo of Trivia Smackdown being played in GitHub Codespaces. 
 
+https://github.com/user-attachments/assets/4f04d4ee-3903-4460-917f-64982bddd54e
 
 
-https://github.com/user-attachments/assets/d6f4bae8-7a4b-4d3f-9e26-af020b95447f
 
 
 
