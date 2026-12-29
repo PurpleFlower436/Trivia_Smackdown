@@ -5,7 +5,10 @@ This is a single player Python trivia game played in GitHub Codespaces. Each pla
 
 Here is a demo of Trivia Smackdown being played in GitHub Codespaces. 
 
-<img width="900" alt="Trivia_Smackdown_demo" src="https://github.com/user-attachments/assets/40be98e8-4d22-449f-814a-b64b19fb8e22" />
+
+
+https://github.com/user-attachments/assets/d6f4bae8-7a4b-4d3f-9e26-af020b95447f
+
 
 
 
